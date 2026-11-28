@@ -11,7 +11,7 @@ import '@/shared/styles/global.scss'
 createRoot(document.getElementById('root')!).render(
     <StrictMode>
         <QueryClientProvider client={queryClient}>
-            <BrowserRouter>
+            <BrowserRouter basename={import.meta.env.BASE_URL}>
                 <App/>
             </BrowserRouter>
             <ReactQueryDevtools initialIsOpen={false}/>
