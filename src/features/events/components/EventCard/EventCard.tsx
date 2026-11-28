@@ -1,4 +1,4 @@
-import {Link} from 'react-router'
+import {Link, useLocation} from 'react-router'
 import {boroughNames} from '@/shared/boroughs'
 import {formatDateTime} from '@/shared/utils/formatDate'
 import type {Event} from '../../types'
@@ -9,11 +9,16 @@ type EventCardProps = {
 }
 
 export default function EventCard({event}: EventCardProps) {
+    const location = useLocation()
     const place = event.parkName ?? event.location ?? 'New York City'
 
     return (
         <li className="event-card">
-            <Link to={`/events/${event.id}`} className="event-card__link">
+            <Link
+                to={`/events/${event.id}`}
+                state={{backTo: `${location.pathname}${location.search}`}}
+                className="event-card__link"
+            >
                 <p className="event-card__date">{formatDateTime(event.startDate)}</p>
                 <h2 className="event-card__title">{event.title}</h2>
                 <p className="event-card__place">

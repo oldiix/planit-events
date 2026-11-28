@@ -11,3 +11,10 @@ export function formatDateTime(value: string | null): string {
         minute: '2-digit',
     })
 }
+
+export function formatTime(value: string): string {
+    return new Date(value).toLocaleTimeString('en-US', {
+        hour: 'numeric',
+        minute: '2-digit',
+    })
+}
