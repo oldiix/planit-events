@@ -16,3 +16,10 @@ export function useEventQuery(id: string) {
         queryFn: ({signal}) => eventRepository.getEventById(id, signal),
     })
 }
+
+export function useParkEventsQuery(parkId: string) {
+    return useQuery({
+        queryKey: ['park-events', parkId],
+        queryFn: ({signal}) => eventRepository.getEventsByPark(parkId, signal),
+    })
+}
