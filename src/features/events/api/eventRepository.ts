@@ -90,6 +90,17 @@ export const eventRepository = {
         }
     },
 
+    async getEventsByPark(parkId: string, signal?: AbortSignal): Promise<Event[]> {
+        const url = buildDatasetUrl(EVENTS_DATASET, {
+            $where: `upper(parkids) = ${quote(parkId.toUpperCase())}`,
+            $order: orderBy.date,
+            $limit: 100,
+        })
+        const records = await getJson<ApiEventRecord[]>(url, signal)
+
+        return records.map(toEvent)
+    },
+
     async getEventById(id: string, signal?: AbortSignal): Promise<Event> {
         if (!/^\d+$/.test(id)) {
             throw new HttpError(404, 'Event not found')

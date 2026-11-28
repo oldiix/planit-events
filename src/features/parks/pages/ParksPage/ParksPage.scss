@@ -1,0 +1,16 @@
+@use '@/shared/styles/variables' as *;
+
+.parks-page {
+  &__results {
+    transition: opacity $transition;
+
+    &--updating {
+      opacity: 0.5;
+    }
+  }
+
+  &__count {
+    margin: 0 0 16px;
+    color: $color-text-muted;
+  }
+}

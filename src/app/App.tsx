@@ -3,8 +3,8 @@ import EventDetailsPage from '@/features/events/pages/EventDetailsPage/EventDeta
 import EventsPage from '@/features/events/pages/EventsPage/EventsPage'
 import FavoritesPage from '@/features/favorites/pages/FavoritesPage'
 import MyEventsPage from '@/features/my-events/pages/MyEventsPage'
-import ParkDetailsPage from '@/features/parks/pages/ParkDetailsPage'
-import ParksPage from '@/features/parks/pages/ParksPage'
+import ParkDetailsPage from '@/features/parks/pages/ParkDetailsPage/ParkDetailsPage'
+import ParksPage from '@/features/parks/pages/ParksPage/ParksPage'
 import AppLayout from './layout/AppLayout/AppLayout'
 import NotFoundPage from './pages/NotFoundPage/NotFoundPage'
 

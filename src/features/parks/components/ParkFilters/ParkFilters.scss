@@ -1,0 +1,38 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.park-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+
+  &__search {
+    display: flex;
+    flex: 1;
+    gap: 8px;
+    min-width: 260px;
+  }
+
+  &__input,
+  &__select {
+    padding: 10px 16px;
+    border: 1px solid $color-border;
+    border-radius: $radius-pill;
+    background-color: $color-surface;
+    @include focus-ring;
+  }
+
+  &__input {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__submit {
+    @include button-primary;
+  }
+
+  &__select {
+    cursor: pointer;
+  }
+}
