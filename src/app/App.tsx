@@ -3,8 +3,8 @@ import EventDetailsPage from '@/features/events/pages/EventDetailsPage'
 import EventsPage from '@/features/events/pages/EventsPage'
 import FavoritesPage from '@/features/favorites/pages/FavoritesPage'
 import MyEventsPage from '@/features/my-events/pages/MyEventsPage'
-import VenueDetailsPage from '@/features/venues/pages/VenueDetailsPage'
-import VenuesPage from '@/features/venues/pages/VenuesPage'
+import ParkDetailsPage from '@/features/parks/pages/ParkDetailsPage'
+import ParksPage from '@/features/parks/pages/ParksPage'
 import AppLayout from './layout/AppLayout/AppLayout'
 import NotFoundPage from './pages/NotFoundPage/NotFoundPage'
 
@@ -15,8 +15,8 @@ export default function App() {
                 <Route index element={<Navigate to="/events" replace/>}/>
                 <Route path="events" element={<EventsPage/>}/>
                 <Route path="events/:eventId" element={<EventDetailsPage/>}/>
-                <Route path="venues" element={<VenuesPage/>}/>
-                <Route path="venues/:venueName" element={<VenueDetailsPage/>}/>
+                <Route path="parks" element={<ParksPage/>}/>
+                <Route path="parks/:parkId" element={<ParkDetailsPage/>}/>
                 <Route path="favorites" element={<FavoritesPage/>}/>
                 <Route path="my-events" element={<MyEventsPage/>}/>
                 <Route path="*" element={<NotFoundPage/>}/>

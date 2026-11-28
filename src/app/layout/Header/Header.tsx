@@ -3,7 +3,7 @@ import './Header.scss'
 
 const navItems = [
     {to: '/events', label: 'Events'},
-    {to: '/venues', label: 'Venues'},
+    {to: '/parks', label: 'Parks'},
     {to: '/favorites', label: 'Favorites'},
     {to: '/my-events', label: 'My events'},
 ]
