@@ -1,0 +1,18 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 40px;
+
+  &__button {
+    @include button;
+  }
+
+  &__info {
+    color: $color-text-muted;
+  }
+}

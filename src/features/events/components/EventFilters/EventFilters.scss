@@ -1,0 +1,42 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.event-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+
+  &__search {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__input,
+  &__select {
+    padding: 10px 16px;
+    border: 1px solid $color-border;
+    border-radius: $radius-pill;
+    background-color: $color-surface;
+    @include focus-ring;
+  }
+
+  &__input {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__submit {
+    @include button-primary;
+  }
+
+  &__selects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  &__select {
+    cursor: pointer;
+  }
+}
