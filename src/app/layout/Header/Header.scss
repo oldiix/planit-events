@@ -1,0 +1,64 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid $color-border;
+  background-color: $color-bg;
+
+  &__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    max-width: $content-width;
+    margin: 0 auto;
+    padding: 16px 20px;
+  }
+
+  &__brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: $color-text;
+    text-decoration: none;
+    @include focus-ring;
+  }
+
+  &__brand-accent {
+    color: $color-accent;
+    font-size: 2rem;
+    line-height: 0;
+  }
+
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  &__link {
+    padding: 8px 16px;
+    border-radius: $radius-pill;
+    font-weight: 600;
+    color: $color-text-muted;
+    text-decoration: none;
+    transition: color $transition,
+    background-color $transition;
+
+    &:hover {
+      color: $color-text;
+    }
+
+    &--active,
+    &--active:hover {
+      color: $color-text;
+      background-color: $color-surface-hover;
+    }
+
+    @include focus-ring;
+  }
+}

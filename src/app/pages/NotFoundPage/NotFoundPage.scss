@@ -1,0 +1,7 @@
+@use '@/shared/styles/mixins' as *;
+
+.not-found-page {
+  &__link {
+    @include button-primary;
+  }
+}

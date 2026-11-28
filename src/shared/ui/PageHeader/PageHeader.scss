@@ -1,0 +1,27 @@
+@use '@/shared/styles/variables' as *;
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+
+  &__title {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+
+  &__subtitle {
+    margin: 8px 0 0;
+    color: $color-text-muted;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 8px;
+  }
+}
