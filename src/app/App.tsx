@@ -1,7 +1,7 @@
 import {Navigate, Route, Routes} from 'react-router'
 import EventDetailsPage from '@/features/events/pages/EventDetailsPage/EventDetailsPage'
 import EventsPage from '@/features/events/pages/EventsPage/EventsPage'
-import FavoritesPage from '@/features/favorites/pages/FavoritesPage'
+import FavoritesPage from '@/features/favorites/pages/FavoritesPage/FavoritesPage'
 import MyEventsPage from '@/features/my-events/pages/MyEventsPage'
 import ParkDetailsPage from '@/features/parks/pages/ParkDetailsPage/ParkDetailsPage'
 import ParksPage from '@/features/parks/pages/ParksPage/ParksPage'

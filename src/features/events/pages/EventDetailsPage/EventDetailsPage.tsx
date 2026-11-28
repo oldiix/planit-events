@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react'
 import {Link, useLocation, useParams} from 'react-router'
+import FavoriteButton from '@/features/favorites/components/FavoriteButton/FavoriteButton'
 import {getErrorMessage} from '@/shared/api/errors'
 import {HttpError} from '@/shared/api/httpClient'
 import {boroughNames} from '@/shared/boroughs'
@@ -74,6 +75,7 @@ function EventInfo({event}: EventInfoProps) {
                 </dl>
 
                 <div className="event-details-page__actions">
+                    <FavoriteButton event={event}/>
                     {event.registrationUrl && (
                         <a
                             href={event.registrationUrl}

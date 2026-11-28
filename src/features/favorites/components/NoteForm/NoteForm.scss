@@ -1,0 +1,46 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  &__label {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  &__input {
+    padding: 10px 14px;
+    border: 1px solid $color-border;
+    border-radius: $radius;
+    background-color: $color-bg;
+    resize: vertical;
+    @include focus-ring;
+
+    &--invalid {
+      border-color: $color-danger;
+    }
+  }
+
+  &__error {
+    margin: 0;
+    font-size: 0.85rem;
+    color: $color-danger;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+
+  &__cancel {
+    @include button;
+  }
+
+  &__submit {
+    @include button-primary;
+  }
+}

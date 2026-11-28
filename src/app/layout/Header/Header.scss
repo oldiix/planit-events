@@ -34,6 +34,15 @@
     line-height: 0;
   }
 
+  &__count {
+    margin-left: 6px;
+    padding: 0 7px;
+    border-radius: $radius-pill;
+    font-size: 0.75rem;
+    color: $color-accent-text;
+    background-color: $color-accent;
+  }
+
   &__nav {
     display: flex;
     flex-wrap: wrap;
