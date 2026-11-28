@@ -1,0 +1,16 @@
+@use '@/shared/styles/mixins' as *;
+
+.my-events-page {
+  &__add {
+    @include button-primary;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}

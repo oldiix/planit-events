@@ -1,0 +1,79 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.my-event-form {
+  @include card;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 640px;
+  margin-bottom: 32px;
+  padding: 24px;
+
+  &__heading {
+    margin: 0;
+    font-size: 1.3rem;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+
+    @media (max-width: $breakpoint-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  &__label {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  &__input {
+    padding: 10px 14px;
+    border: 1px solid $color-border;
+    border-radius: $radius;
+    background-color: $color-bg;
+    resize: vertical;
+    @include focus-ring;
+
+    &--invalid {
+      border-color: $color-danger;
+
+      &:focus-visible {
+        outline-color: $color-danger;
+      }
+    }
+  }
+
+  &__error {
+    margin: 0;
+    font-size: 0.85rem;
+    color: $color-danger;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+
+  &__cancel {
+    @include button;
+  }
+
+  &__submit {
+    @include button-primary;
+
+    &:disabled {
+      cursor: wait;
+    }
+  }
+}

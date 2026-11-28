@@ -21,6 +21,10 @@
 
     &--invalid {
       border-color: $color-danger;
+
+      &:focus-visible {
+        outline-color: $color-danger;
+      }
     }
   }
 
