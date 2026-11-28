@@ -1,4 +1,5 @@
 import {Link, NavLink} from 'react-router'
+import {useFavoritesStore} from '@/features/favorites/store/useFavoritesStore'
 import './Header.scss'
 
 const navItems = [
@@ -13,6 +14,8 @@ function getLinkClassName({isActive}: { isActive: boolean }): string {
 }
 
 export default function Header() {
+    const favoritesCount = useFavoritesStore((state) => state.favorites.length)
+
     return (
         <header className="header">
             <div className="header__inner">
@@ -24,6 +27,9 @@ export default function Header() {
                     {navItems.map((item) => (
                         <NavLink key={item.to} to={item.to} className={getLinkClassName}>
                             {item.label}
+                            {item.to === '/favorites' && favoritesCount > 0 && (
+                                <span className="header__count">{favoritesCount}</span>
+                            )}
                         </NavLink>
                     ))}
                 </nav>

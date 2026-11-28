@@ -1,0 +1,12 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.favorite-button {
+  @include button;
+
+  &--saved,
+  &--saved:hover {
+    border-color: $color-accent;
+    color: $color-accent;
+  }
+}
