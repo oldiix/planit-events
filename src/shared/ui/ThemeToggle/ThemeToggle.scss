@@ -1,0 +1,23 @@
+@use '@/shared/styles/variables' as *;
+@use '@/shared/styles/mixins' as *;
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 16px;
+  border: 1px solid $color-border;
+  border-radius: $radius-pill;
+  font-weight: 600;
+  color: $color-text;
+  background-color: $color-surface;
+  cursor: pointer;
+  transition: background-color $transition;
+
+  &:hover {
+    background-color: $color-surface-hover;
+  }
+
+  @include focus-ring;
+}

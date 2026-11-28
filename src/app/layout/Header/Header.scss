@@ -29,7 +29,7 @@
   }
 
   &__brand-accent {
-    color: $color-accent;
+    color: $color-accent-strong;
     font-size: 2rem;
     line-height: 0;
   }
@@ -41,6 +41,13 @@
     font-size: 0.75rem;
     color: $color-accent-text;
     background-color: $color-accent;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
   }
 
   &__nav {
