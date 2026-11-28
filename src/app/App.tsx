@@ -1,12 +1,14 @@
+import {lazy} from 'react'
 import {Navigate, Route, Routes} from 'react-router'
-import EventDetailsPage from '@/features/events/pages/EventDetailsPage/EventDetailsPage'
-import EventsPage from '@/features/events/pages/EventsPage/EventsPage'
-import FavoritesPage from '@/features/favorites/pages/FavoritesPage/FavoritesPage'
-import MyEventsPage from '@/features/my-events/pages/MyEventsPage/MyEventsPage'
-import ParkDetailsPage from '@/features/parks/pages/ParkDetailsPage/ParkDetailsPage'
-import ParksPage from '@/features/parks/pages/ParksPage/ParksPage'
 import AppLayout from './layout/AppLayout/AppLayout'
 import NotFoundPage from './pages/NotFoundPage/NotFoundPage'
+
+const EventsPage = lazy(() => import('@/features/events/pages/EventsPage/EventsPage'))
+const EventDetailsPage = lazy(() => import('@/features/events/pages/EventDetailsPage/EventDetailsPage'))
+const ParksPage = lazy(() => import('@/features/parks/pages/ParksPage/ParksPage'))
+const ParkDetailsPage = lazy(() => import('@/features/parks/pages/ParkDetailsPage/ParkDetailsPage'))
+const FavoritesPage = lazy(() => import('@/features/favorites/pages/FavoritesPage/FavoritesPage'))
+const MyEventsPage = lazy(() => import('@/features/my-events/pages/MyEventsPage/MyEventsPage'))
 
 export default function App() {
     return (
