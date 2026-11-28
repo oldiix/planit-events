@@ -12,7 +12,7 @@ export default function AppLayout() {
             </main>
 
             <footer className="app-layout__footer">
-                Event data: «Que faire à Paris ?», Ville de Paris (ODbL)
+                Event data: NYC Parks Events, NYC Open Data
             </footer>
         </div>
     )
