@@ -1,0 +1,17 @@
+export const eventCategories = [
+    'Fitness',
+    'Dance',
+    'Yoga & Pilates Classes',
+    'Running/Jogging',
+    'Art',
+    'Arts & Crafts',
+    'History',
+    'Tours',
+    'Nature',
+    'Gardening',
+    'Waterfront',
+    'Best for Kids',
+    'Seniors',
+    'Education',
+    'Volunteer',
+]
