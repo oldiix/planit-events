@@ -1,0 +1,23 @@
+@use '@/shared/styles/variables' as *;
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  &__main {
+    flex: 1;
+    width: 100%;
+    max-width: $content-width;
+    margin: 0 auto;
+    padding: 40px 20px 64px;
+  }
+
+  &__footer {
+    padding: 24px 20px;
+    border-top: 1px solid $color-border;
+    font-size: 0.85rem;
+    text-align: center;
+    color: $color-text-muted;
+  }
+}

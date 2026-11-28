@@ -1,0 +1,49 @@
+@use 'variables' as *;
+
+:root {
+  color-scheme: dark;
+  --color-bg: #0b0b0d;
+  --color-surface: #16161a;
+  --color-surface-hover: #202027;
+  --color-border: #2c2c34;
+  --color-text: #f5f5f7;
+  --color-text-muted: #9a9aa5;
+  --color-accent: #d4ff3f;
+  --color-accent-text: #0b0b0d;
+  --color-danger: #ff6b6b;
+  --color-success: #3ddc84;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $font-family;
+  line-height: 1.5;
+  color: $color-text;
+  background-color: $color-bg;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
